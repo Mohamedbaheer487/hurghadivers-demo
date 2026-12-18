@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hurghadivers | PADI Diving in Hurghada, Red Sea</title>
+<meta name="description" content="Hurghadivers: daily diving trips, first dives and private guides in Hurghada, Red Sea. Book on WhatsApp.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#031a2b;--sea:#06314f;--aqua:#3fd0d4;--aqua2:#9df2ef;--sand:#f4ead8;--coral:#ff7a59;--ink:#0b2233;--muted:#5d7182;--line:#dfe7ec}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:#f6f9fa;color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2{font-family:Unbounded,system-ui,sans-serif;font-weight:700;letter-spacing:-.03em;line-height:1.02}
+h1{font-size:clamp(44px,7.4vw,104px)}h2{font-size:clamp(32px,4.4vw,58px)}
+h1 em,h2 em{font-style:normal;color:var(--aqua)}
+.eb{font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--aqua)}
+.sub{color:var(--muted);max-width:560px;font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:800;font-size:15px;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.ba{background:var(--aqua);color:var(--deep)}.ba:hover{box-shadow:0 12px 30px -10px rgba(63,208,212,.8)}
+.bw{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.3)}
+.nav{position:fixed;inset:0 0 auto;z-index:30;transition:background .3s}
+.nav.s{background:rgba(3,26,43,.88);backdrop-filter:blur(14px)}
+.nav .in{display:flex;align-items:center;justify-content:space-between;height:76px;color:#fff;gap:14px}
+.logo{font-family:Unbounded;font-weight:700;font-size:22px;white-space:nowrap}.logo span{color:var(--aqua)}
+.links{display:flex;gap:28px;font-weight:700;font-size:14px;color:#cfe3ea}.links a:hover{color:var(--aqua2)}
+.nr{display:flex;gap:16px;align-items:center;font-weight:800;font-size:14px}
+@media(max-width:860px){.links{display:none}}@media(max-width:520px){.nr .btn{display:none}}
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;padding:120px 0 80px}
+.hero img{position:absolute;inset:0;width:100%;height:115%;object-fit:cover;will-change:transform}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,26,43,.35),rgba(3,26,43,.15) 40%,rgba(3,26,43,.9))}
+#fx{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero p{color:#d6eaf0;max-width:560px;font-size:18px;margin:20px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hs{display:flex;gap:34px;margin-top:40px;flex-wrap:wrap}
+.hs b{font-family:Unbounded;font-size:30px;display:block;line-height:1;color:var(--aqua2)}.hs span{font-size:13px;color:#a9c6d2}
+/* depth gauge */
+.gauge{position:fixed;top:50%;inset-inline-end:18px;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;align-items:center;gap:8px;font-family:Unbounded;font-size:12px;color:var(--aqua);mix-blend-mode:difference}
+.gauge .bar{width:3px;height:160px;background:rgba(63,208,212,.25);border-radius:3px;position:relative;overflow:hidden}
+.gauge .fill{position:absolute;inset:0 0 auto;background:var(--aqua);height:0}
+@media(max-width:700px){.gauge{display:none}}
+section{padding:110px 0}
+/* experiences */
+.ex{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px;perspective:1200px}
+@media(max-width:1000px){.ex{grid-template-columns:1fr 1fr}}@media(max-width:560px){.ex{grid-template-columns:1fr}}
+.card{position:relative;border-radius:26px;overflow:hidden;min-height:420px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:24px;cursor:pointer;transform-style:preserve-3d;transition:transform .15s ease-out}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.card:hover img{transform:scale(1.08)}
+.card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(3,26,43,.92))}
+.card>*:not(img){position:relative;z-index:2}
+.card .lv{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--aqua2)}
+.card h3{font-family:Unbounded;font-size:22px;margin:6px 0 8px;line-height:1.15}
+.card p{font-size:14px;color:#cfe0e8}
+.card .go{margin-top:14px;font-weight:800;font-size:14px;color:var(--aqua)}
+/* why */
+.dark{background:var(--deep);color:#fff}.dark .sub{color:#a9c6d2}
+.why{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.wl{display:grid;gap:22px;margin-top:30px}
+.wl div{display:flex;gap:18px}
+.wl i{flex:none;width:46px;height:46px;border-radius:14px;background:rgba(63,208,212,.14);color:var(--aqua);display:grid;place-items:center;font-style:normal;font-family:Unbounded;font-size:16px}
+.wl h3{font-size:18px}.wl p{color:#a9c6d2;font-size:15px}
+.wimg{border-radius:28px;overflow:hidden;height:540px;position:relative}
+.wimg img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;bottom:20px;inset-inline-start:20px;background:rgba(255,255,255,.92);color:var(--ink);border-radius:18px;padding:14px 18px;font-size:13px}
+.badge b{font-family:Unbounded;font-size:24px;display:block;line-height:1.1}
+@media(max-width:900px){.why{grid-template-columns:1fr}.wimg{height:380px}}
+/* booking */
+.book{display:grid;grid-template-columns:.85fr 1.15fr;gap:46px;background:#fff;border-radius:32px;padding:50px;border:1px solid var(--line);box-shadow:0 40px 80px -50px rgba(3,26,43,.45)}
+form{display:grid;gap:14px}.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:13px;font-weight:800}
+input,select,textarea{font:inherit;font-weight:500;padding:13px 14px;border:1.5px solid var(--line);border-radius:14px;background:#f7fafb;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--aqua);background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 15px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;color:var(--muted)}
+.chips button.on{background:var(--deep);border-color:var(--deep);color:#fff}
+.prev{background:#e9fbf3;border:1px dashed #8fd9b3;border-radius:14px;padding:14px;font-size:14px;white-space:pre-line;color:#14532d}
+.wa{background:#25d366;color:#fff}
+@media(max-width:900px){.book{grid-template-columns:1fr;padding:28px}.row{grid-template-columns:1fr}}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1.3fr;gap:24px;margin-top:36px}
+.vbox{background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px;display:grid;gap:12px;align-content:start}
+.map{border-radius:24px;overflow:hidden;border:1px solid var(--line)}.map iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+@media(max-width:860px){.visit{grid-template-columns:1fr}}
+footer{background:var(--deep);color:#8fb0be;padding:44px 0;font-size:14px}footer .demo{font-size:12px;margin-top:8px;color:#6f93a3}
+.waf{position:fixed;inset-inline-end:22px;bottom:22px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.45)}
+.intro{animation:up 1.1s cubic-bezier(.2,.7,.2,1) both}@keyframes up{from{opacity:0;transform:translateY(30px)}}
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+html[lang=ar] body,html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] .card h3,html[lang=ar] button,html[lang=ar] input,html[lang=ar] select,html[lang=ar] textarea,html[lang=ar] .hs b,html[lang=ar] .badge b{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif}
+html[lang=ar] *{letter-spacing:0!important}
+html[lang=ar] h1{font-size:clamp(40px,6vw,82px);line-height:1.2}html[lang=ar] h2{font-size:clamp(30px,3.8vw,50px);line-height:1.25}
+html[lang=ar] .card .lv,html[lang=ar] .eb{text-transform:none}
+</style>
+</head>
+<body>
+<header class="nav" id="nav"><div class="wrap in">
+  <a class="logo" href="#">Hurgha<span>divers</span></a>
+  <nav class="links"><a href="#dives" data-t="n1">Dives</a><a href="#why" data-t="n2">Why us</a><a href="#book" data-t="n3">Book</a><a href="#visit" data-t="n4">Find us</a></nav>
+  <div class="nr"><a id="lang" href="ar.html">العربية</a><a class="btn ba" href="#book" style="min-height:44px" data-t="nb">Book a dive</a></div>
+</div></header>
+
+<div class="gauge" aria-hidden="true"><span id="dm">0 m</span><div class="bar"><div class="fill" id="df"></div></div><span>30 m</span></div>
+
+<section class="hero">
+  <img src="https://images.unsplash.com/photo-1581807307911-3502120a1cb5?auto=format&fit=crop&w=2000&q=75" alt="Diver over a Red Sea reef" id="himg">
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="wrap intro">
+    <span class="eb" data-t="h0">PADI diving · Sheraton Street, Hurghada</span>
+    <h1 style="margin-top:16px" data-t="h1">Breathe under<br>the <em>Red Sea</em>.</h1>
+    <p data-t="h2">Daily dive trips, first dives for beginners and private guides, with an instructor who stays calm so you can enjoy every minute.</p>
+    <div class="cta"><a class="btn ba" href="#book" data-t="h3">Book on WhatsApp</a><a class="btn bw" href="#dives" data-t="h4">See the dives</a></div>
+    <div class="hs"><div><b>5.0</b><span data-t="s1">Google rating</span></div><div><b>211</b><span data-t="s2">Google reviews</span></div><div><b>EN · FR · AR</b><span data-t="s3">we speak your language</span></div></div>
+  </div>
+</section>
+
+<section id="dives">
+  <div class="wrap">
+    <div class="rv"><span class="eb" data-t="d0">Dives</span><h2 style="margin-top:10px" data-t="d1">Pick your <em>first splash</em>.</h2><p class="sub" style="margin-top:14px" data-t="d2">Never dived before or already certified, there is a dive for you. Tap one to start your booking.</p></div>
+    <div class="ex">
+      <div class="card rv" data-pick="First dive (no experience)"><img src="https://images.unsplash.com/photo-1777715821806-0af9fbd5f3e6?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"><span class="lv" data-t="c1l">No experience</span><h3 data-t="c1">Your first dive</h3><p data-t="c1p">A calm briefing, shallow water and an instructor next to you the whole time.</p><span class="go" data-t="cb">Book this →</span></div>
+      <div class="card rv" data-pick="Daily boat dives"><img src="https://images.unsplash.com/photo-1785912945676-a899aaf3432e?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"><span class="lv" data-t="c2l">Certified divers</span><h3 data-t="c2">Daily boat dives</h3><p data-t="c2p">Two dives a day at Hurghada's best reefs, with sites picked for the day's conditions.</p><span class="go" data-t="cb">Book this →</span></div>
+      <div class="card rv" data-pick="Private guide"><img src="https://images.unsplash.com/photo-1651871756929-09d7bde4e97d?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"><span class="lv" data-t="c3l">Just your group</span><h3 data-t="c3">Private guide</h3><p data-t="c3p">Your own guide, your own pace. Perfect for couples, families and photographers.</p><span class="go" data-t="cb">Book this →</span></div>
+      <div class="card rv" data-pick="PADI course"><img src="https://images.unsplash.com/photo-1759322725922-9b48e178924e?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy"><span class="lv" data-t="c4l">Get certified</span><h3 data-t="c4">PADI courses</h3><p data-t="c4p">Learn to dive properly and get a certificate that works all over the world.</p><span class="go" data-t="cb">Book this →</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="dark">
+  <div class="wrap why">
+    <div class="rv">
+      <span class="eb" data-t="w0">Why Hurghadivers</span><h2 style="margin-top:10px" data-t="w1">What divers <em>keep saying</em>.</h2>
+      <p class="sub" style="margin-top:14px" data-t="w2">From 211 reviews, all 5 stars on average. These are the things people mention most.</p>
+      <div class="wl">
+        <div><i>01</i><span><h3 data-t="y1">Patient instructors</h3><p data-t="y1p">Clear briefings, even if your English isn't perfect. First-timers say they felt safe from the first breath.</p></span></div>
+        <div><i>02</i><span><h3 data-t="y2">Flexible dive sites</h3><p data-t="y2p">Feeling seasick or nervous? The team picks calmer spots and adjusts the plan for you.</p></span></div>
+        <div><i>03</i><span><h3 data-t="y3">Photos and videos</h3><p data-t="y3p">Take home the memories: underwater photos and videos of your dive.</p></span></div>
+      </div>
+    </div>
+    <div class="wimg rv"><img src="https://images.unsplash.com/photo-1788900157675-8922e4389074?auto=format&fit=crop&w=1200&q=70" alt="Boat on turquoise water" loading="lazy"><div class="badge"><b>5.0 ★</b><span data-t="bd">211 Google reviews</span></div></div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap">
+    <div class="book rv">
+      <div>
+        <span class="eb" data-t="b0">Book in 1 minute</span><h2 style="margin-top:10px" data-t="b1">Your dive, <em>ready on WhatsApp</em>.</h2>
+        <p class="sub" style="margin-top:14px" data-t="b2">Choose your dive, date and group. We write the message for you, you just press send. The team replies with the pickup time from your hotel.</p>
+      </div>
+      <form id="f" novalidate>
+        <label><span data-t="l1">Dive</span><div class="chips" id="dive"></div></label>
+        <div class="row"><label><span data-t="l2">Date</span><input type="date" id="date"></label><label><span data-t="l3">People</span><select id="ppl"></select></label></div>
+        <div class="row"><label><span data-t="l4">Your level</span><select id="lvl"></select></label><label><span data-t="l5">Hotel (for pickup)</span><input id="hotel"></label></div>
+        <label><span data-t="l6">Your name</span><input id="nm" autocomplete="name"></label>
+        <div class="prev" id="prev"></div>
+        <a class="btn wa" id="send" target="_blank" rel="noopener" href="#" data-t="l7">Send on WhatsApp</a>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv"><span class="eb" data-t="v0">Find us</span><h2 style="margin-top:10px" data-t="v1">On <em>Sheraton Street</em>.</h2></div>
+    <div class="visit rv">
+      <div class="vbox">
+        <b data-t="v2">Hurghadivers</b>
+        <p data-t="v3">Sheraton Street, Hurghada, Red Sea</p>
+        <p><a href="tel:+201011618171" dir="ltr" style="font-weight:800">010 1161 8171</a></p>
+        <p><a href="mailto:hurghadivers@gmail.com" style="font-weight:700">hurghadivers@gmail.com</a></p>
+        <a class="btn ba" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hurghadivers+Sheraton+Street+Hurghada" data-t="v4">Get directions</a>
+        <a class="btn" style="background:#eef4f6" target="_blank" rel="noopener" href="https://www.instagram.com/hurghadivers/">Instagram</a>
+      </div>
+      <div class="map"><iframe loading="lazy" title="Map" src="https://www.google.com/maps?q=Hurghadivers,+Sheraton+Street,+Hurghada&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <b style="color:#fff">Hurghadivers</b> · <span data-t="ft">PADI diving in Hurghada, Red Sea</span>
+  <p class="demo" data-t="fd">Demo prepared by Nova Digital Foundry. Photos are stock images until Hurghadivers' own photos and videos are added.</p>
+</div></footer>
+<a class="waf" id="waF" target="_blank" rel="noopener" href="#" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg></a>
+<script>
+const AR=document.documentElement.lang==='ar',L=(e,a)=>AR?a:e;
+const T={n1:'الغطسات',n2:'لماذا نحن',n3:'الحجز',n4:'موقعنا',nb:'احجز غطسة',
+h0:'غوص PADI · شارع الشيراتون، الغردقة',h1:'تنفّس تحت<br>مياه <em>البحر الأحمر</em>.',h2:'رحلات غوص يومية، وغطسة أولى للمبتدئين، ومرشدون خاصون، مع مدرب هادئ يجعلك تستمتع بكل دقيقة.',h3:'احجز عبر واتساب',h4:'الغطسات',
+s1:'تقييم جوجل',s2:'تقييمًا على جوجل',s3:'نتحدث لغتك',
+d0:'الغطسات',d1:'اختر <em>غطستك الأولى</em>.',d2:'سواء لم تغص من قبل أو لديك شهادة، هناك غطسة تناسبك. اضغط على أي منها لتبدأ الحجز.',
+c1l:'دون خبرة',c1:'غطستك الأولى',c1p:'شرح هادئ ومياه ضحلة ومدرب بجانبك طوال الوقت.',c2l:'للغواصين المعتمدين',c2:'غطسات يومية بالمركب',c2p:'غطستان يوميًا في أجمل شعاب الغردقة، والأماكن تُختار حسب حالة البحر.',c3l:'لمجموعتك فقط',c3:'مرشد خاص',c3p:'مرشدك الخاص وبالسرعة التي تناسبك. مثالي للأزواج والعائلات والمصورين.',c4l:'احصل على شهادة',c4:'دورات PADI',c4p:'تعلّم الغوص بطريقة صحيحة واحصل على شهادة معترف بها في كل العالم.',cb:'احجز ←',
+w0:'لماذا هورغاديفرز',w1:'ما يكرره <em>الغواصون</em>.',w2:'من 211 تقييمًا بمتوسط 5 نجوم، هذه أكثر الأشياء التي يذكرها الناس.',
+y1:'مدربون صبورون',y1p:'شرح واضح حتى لو لم تكن لغتك الإنجليزية ممتازة. المبتدئون يقولون إنهم شعروا بالأمان من أول نفس.',y2:'أماكن غوص مرنة',y2p:'تشعر بدوار البحر أو بالتوتر؟ يختار الفريق أماكن أهدأ ويعدّل الخطة لك.',y3:'صور وفيديو',y3p:'احتفظ بالذكريات: صور وفيديوهات لغطستك تحت الماء.',bd:'211 تقييمًا على جوجل',
+b0:'احجز في دقيقة',b1:'غطستك <em>جاهزة على واتساب</em>.',b2:'اختر الغطسة والتاريخ وعدد الأفراد. نكتب الرسالة لك وأنت تضغط إرسال فقط. ويرد الفريق بموعد الاستلام من فندقك.',
+l1:'الغطسة',l2:'التاريخ',l3:'عدد الأفراد',l4:'مستواك',l5:'الفندق (للاستلام)',l6:'اسمك',l7:'أرسل عبر واتساب',
+v0:'موقعنا',v1:'في <em>شارع الشيراتون</em>.',v2:'هورغاديفرز',v3:'شارع الشيراتون، الغردقة، البحر الأحمر',v4:'الاتجاهات',
+ft:'غوص PADI في الغردقة، البحر الأحمر',fd:'نسخة تجريبية من إعداد Nova Digital Foundry. الصور عامة حتى تُضاف صور وفيديوهات هورغاديفرز الحقيقية.'};
+if(AR){document.querySelectorAll('[data-t]').forEach(e=>{if(T[e.dataset.t])e.innerHTML=T[e.dataset.t]});document.title='هورغاديفرز | غوص PADI في الغردقة، البحر الأحمر';lang.textContent='English';lang.href='index.html'}
+const PH='201011618171';
+const DIVES=[['First dive (no experience)','الغطسة الأولى (دون خبرة)'],['Daily boat dives','غطسات يومية بالمركب'],['Private guide','مرشد خاص'],['PADI course','دورة PADI']];
+const LV=[['Never dived','لم أغص من قبل'],['Open Water','Open Water'],['Advanced or higher','Advanced أو أعلى']];
+let pick=DIVES[0][0];
+dive.innerHTML=DIVES.map((d,i)=>`<button type="button" data-d="${d[0]}" class="${i?'':'on'}">${L(d[0],d[1])}</button>`).join('');
+ppl.innerHTML=[1,2,3,4,5,6].map(n=>`<option>${n}</option>`).join('')+`<option value="7+">7+</option>`;ppl.value='2';
+lvl.innerHTML=LV.map(l=>`<option value="${l[0]}">${L(l[0],l[1])}</option>`).join('');
+hotel.placeholder=L('e.g. Steigenberger','مثال: شتايجنبرجر');nm.placeholder=L('Your name','اسمك');
+const iso=d=>new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+date.min=iso(new Date());date.value=iso(new Date(Date.now()+864e5));
+function build(){const d=DIVES.find(x=>x[0]===pick),lv=LV.find(x=>x[0]===lvl.value);
+  const dd=new Date(date.value+'T12:00').toLocaleDateString(AR?'ar-EG':'en-GB',{weekday:'long',day:'numeric',month:'long'});
+  const m=AR?`مرحبًا هورغاديفرز، أريد حجز: ${d[1]}\nالتاريخ: ${dd}\nعدد الأفراد: ${ppl.value}\nالمستوى: ${lv[1]}\nالفندق: ${hotel.value||'-'}\nالاسم: ${nm.value||'-'}`
+  :`Hello Hurghadivers, I'd like to book: ${d[0]}\nDate: ${dd}\nPeople: ${ppl.value}\nLevel: ${lv[0]}\nHotel: ${hotel.value||'-'}\nName: ${nm.value||'-'}`;
+  prev.textContent=m;send.href=`https://wa.me/${PH}?text=${encodeURIComponent(m)}`}
+dive.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pick=b.dataset.d;dive.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));if(pick==='First dive (no experience)')lvl.value='Never dived';build()});
+['date','ppl','lvl','hotel','nm'].forEach(i=>document.getElementById(i).addEventListener('input',build));build();
+document.querySelectorAll('.card').forEach(c=>{c.addEventListener('click',()=>{const b=dive.querySelector(`[data-d="${c.dataset.pick}"]`);b.click();document.getElementById('book').scrollIntoView()});
+ c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*12}deg) rotateX(${-y*12}deg)`});c.addEventListener('pointerleave',()=>c.style.transform='')});
+waF.href=`https://wa.me/${PH}?text=${encodeURIComponent(L('Hello Hurghadivers, I have a question about diving.','مرحبًا هورغاديفرز، لدي سؤال عن الغوص.'))}`;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+addEventListener('scroll',()=>{nav.classList.toggle('s',scrollY>30);const p=Math.min(1,scrollY/(document.body.scrollHeight-innerHeight||1));dm.textContent=Math.round(p*30)+' m';df.style.height=p*100+'%';himg.style.transform=`translateY(${scrollY*.25}px)`},{passive:true});
+/* bubbles + light rays */
+(()=>{const c=fx,x=c.getContext('2d');if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;let w,h,B=[];
+function rs(){w=c.width=c.offsetWidth*devicePixelRatio;h=c.height=c.offsetHeight*devicePixelRatio}rs();addEventListener('resize',rs);
+for(let i=0;i<70;i++)B.push({x:Math.random(),y:Math.random(),r:1+Math.random()*4,s:.0006+Math.random()*.0018,o:Math.random()*6});
+let mx=.5;addEventListener('pointermove',e=>mx=e.clientX/innerWidth,{passive:true});
+function f(t){x.clearRect(0,0,w,h);
+ for(let i=0;i<5;i++){const cx=(i/5+mx*.08+Math.sin(t/4000+i)*.03)*w;const g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,'rgba(180,250,255,.16)');g.addColorStop(1,'rgba(180,250,255,0)');x.fillStyle=g;x.beginPath();x.moveTo(cx-20*devicePixelRatio,0);x.lineTo(cx+20*devicePixelRatio,0);x.lineTo(cx+140*devicePixelRatio,h);x.lineTo(cx-60*devicePixelRatio,h);x.fill()}
+ B.forEach(b=>{b.y-=b.s;if(b.y<-.05){b.y=1.05;b.x=Math.random()}const px=(b.x+Math.sin(t/900+b.o)*.006)*w,py=b.y*h;x.beginPath();x.arc(px,py,b.r*devicePixelRatio,0,7);x.strokeStyle='rgba(220,255,255,.55)';x.lineWidth=devicePixelRatio;x.stroke()});
+ requestAnimationFrame(f)}requestAnimationFrame(f)})();
+</script>
+</body>
+</html>
