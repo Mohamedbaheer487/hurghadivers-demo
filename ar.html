@@ -115,7 +115,7 @@ html[lang=ar] .card .lv,html[lang=ar] .eb{text-transform:none}
     <span class="eb" data-t="h0">PADI diving · Sheraton Street, Hurghada</span>
     <h1 style="margin-top:16px" data-t="h1">Breathe under<br>the <em>Red Sea</em>.</h1>
     <p data-t="h2">Daily dive trips, first dives for beginners and private guides, with an instructor who stays calm so you can enjoy every minute.</p>
-    <div class="cta"><a class="btn ba" href="#book" data-t="h3">Book on WhatsApp</a><a class="btn bw" href="#dives" data-t="h4">See the dives</a></div>
+    <div class="cta"><a class="btn ba" href="#book" data-t="h3">Book a dive</a><a class="btn bw" href="#dives" data-t="h4">See the dives</a></div>
     <div class="hs"><div><b>5.0</b><span data-t="s1">Google rating</span></div><div><b>211</b><span data-t="s2">Google reviews</span></div><div><b>EN · FR · AR</b><span data-t="s3">we speak your language</span></div></div>
   </div>
 </section>
@@ -151,16 +151,17 @@ html[lang=ar] .card .lv,html[lang=ar] .eb{text-transform:none}
   <div class="wrap">
     <div class="book rv">
       <div>
-        <span class="eb" data-t="b0">Book in 1 minute</span><h2 style="margin-top:10px" data-t="b1">Your dive, <em>ready on WhatsApp</em>.</h2>
-        <p class="sub" style="margin-top:14px" data-t="b2">Choose your dive, date and group. We write the message for you, you just press send. The team replies with the pickup time from your hotel.</p>
+        <span class="eb" data-t="b0">Book in 1 minute</span><h2 style="margin-top:10px" data-t="b1">Your dive, <em>booked in 1 minute</em>.</h2>
+        <p class="sub" style="margin-top:14px" data-t="b2">Choose your dive, date, group and pickup time. Your booking goes straight to the dive team, and they confirm the pickup from your hotel on WhatsApp.</p>
       </div>
       <form id="f" novalidate>
         <label><span data-t="l1">Dive</span><div class="chips" id="dive"></div></label>
         <div class="row"><label><span data-t="l2">Date</span><input type="date" id="date"></label><label><span data-t="l3">People</span><select id="ppl"></select></label></div>
         <div class="row"><label><span data-t="l4">Your level</span><select id="lvl"></select></label><label><span data-t="l5">Hotel (for pickup)</span><input id="hotel"></label></div>
-        <label><span data-t="l6">Your name</span><input id="nm" autocomplete="name"></label>
-        <div class="prev" id="prev"></div>
-        <a class="btn wa" id="send" target="_blank" rel="noopener" href="#" data-t="l7">Send on WhatsApp</a>
+        <div class="row"><label><span data-t="l6">Your name</span><input id="nm" autocomplete="name"></label><label><span data-t="l8">WhatsApp / phone</span><input id="phn" type="tel" autocomplete="tel" dir="ltr"></label></div>
+        <label><span data-t="l9">Pickup time</span><div class="chips" id="tm"></div></label>
+        <div class="prev" id="prev" hidden></div>
+        <button class="btn wa" id="send" type="submit" data-t="l7" style="border:0;cursor:pointer;width:100%">Book my dive</button>
       </form>
     </div>
   </div>
@@ -188,17 +189,18 @@ html[lang=ar] .card .lv,html[lang=ar] .eb{text-transform:none}
   <p class="demo" data-t="fd">Demo prepared by Nova Digital Foundry. Photos are stock images until Hurghadivers' own photos and videos are added.</p>
 </div></footer>
 <a class="waf" id="waF" target="_blank" rel="noopener" href="#" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg></a>
+<script src="data.js"></script><script src="store.js"></script>
 <script>
 const AR=document.documentElement.lang==='ar',L=(e,a)=>AR?a:e;
 const T={n1:'الغطسات',n2:'لماذا نحن',n3:'الحجز',n4:'موقعنا',nb:'احجز غطسة',
-h0:'غوص PADI · شارع الشيراتون، الغردقة',h1:'تنفّس تحت<br>مياه <em>البحر الأحمر</em>.',h2:'رحلات غوص يومية، وغطسة أولى للمبتدئين، ومرشدون خاصون، مع مدرب هادئ يجعلك تستمتع بكل دقيقة.',h3:'احجز عبر واتساب',h4:'الغطسات',
+h0:'غوص PADI · شارع الشيراتون، الغردقة',h1:'تنفّس تحت<br>مياه <em>البحر الأحمر</em>.',h2:'رحلات غوص يومية، وغطسة أولى للمبتدئين، ومرشدون خاصون، مع مدرب هادئ يجعلك تستمتع بكل دقيقة.',h3:'احجز غطسة',h4:'الغطسات',
 s1:'تقييم جوجل',s2:'تقييمًا على جوجل',s3:'نتحدث لغتك',
 d0:'الغطسات',d1:'اختر <em>غطستك الأولى</em>.',d2:'سواء لم تغص من قبل أو لديك شهادة، هناك غطسة تناسبك. اضغط على أي منها لتبدأ الحجز.',
 c1l:'دون خبرة',c1:'غطستك الأولى',c1p:'شرح هادئ ومياه ضحلة ومدرب بجانبك طوال الوقت.',c2l:'للغواصين المعتمدين',c2:'غطسات يومية بالمركب',c2p:'غطستان يوميًا في أجمل شعاب الغردقة، والأماكن تُختار حسب حالة البحر.',c3l:'لمجموعتك فقط',c3:'مرشد خاص',c3p:'مرشدك الخاص وبالسرعة التي تناسبك. مثالي للأزواج والعائلات والمصورين.',c4l:'احصل على شهادة',c4:'دورات PADI',c4p:'تعلّم الغوص بطريقة صحيحة واحصل على شهادة معترف بها في كل العالم.',cb:'احجز ←',
 w0:'لماذا هورغاديفرز',w1:'ما يكرره <em>الغواصون</em>.',w2:'من 211 تقييمًا بمتوسط 5 نجوم، هذه أكثر الأشياء التي يذكرها الناس.',
 y1:'مدربون صبورون',y1p:'شرح واضح حتى لو لم تكن لغتك الإنجليزية ممتازة. المبتدئون يقولون إنهم شعروا بالأمان من أول نفس.',y2:'أماكن غوص مرنة',y2p:'تشعر بدوار البحر أو بالتوتر؟ يختار الفريق أماكن أهدأ ويعدّل الخطة لك.',y3:'صور وفيديو',y3p:'احتفظ بالذكريات: صور وفيديوهات لغطستك تحت الماء.',bd:'211 تقييمًا على جوجل',
-b0:'احجز في دقيقة',b1:'غطستك <em>جاهزة على واتساب</em>.',b2:'اختر الغطسة والتاريخ وعدد الأفراد. نكتب الرسالة لك وأنت تضغط إرسال فقط. ويرد الفريق بموعد الاستلام من فندقك.',
-l1:'الغطسة',l2:'التاريخ',l3:'عدد الأفراد',l4:'مستواك',l5:'الفندق (للاستلام)',l6:'اسمك',l7:'أرسل عبر واتساب',
+b0:'احجز في دقيقة',b1:'غطستك <em>محجوزة في دقيقة</em>.',b2:'اختر الغطسة والتاريخ وعدد الأفراد وموعد الاستلام. حجزك يصل مباشرة لفريق الغوص، ويؤكدون موعد الاستلام من فندقك على واتساب.',
+l1:'الغطسة',l2:'التاريخ',l3:'عدد الأفراد',l4:'مستواك',l5:'الفندق (للاستلام)',l6:'اسمك',l7:'احجز غطستي',l8:'واتساب / الهاتف',l9:'موعد الاستلام',
 v0:'موقعنا',v1:'في <em>شارع الشيراتون</em>.',v2:'هورغاديفرز',v3:'شارع الشيراتون، الغردقة، البحر الأحمر',v4:'الاتجاهات',
 ft:'غوص PADI في الغردقة، البحر الأحمر',fd:'نسخة تجريبية من إعداد Nova Digital Foundry. الصور عامة حتى تُضاف صور وفيديوهات هورغاديفرز الحقيقية.'};
 if(AR){document.querySelectorAll('[data-t]').forEach(e=>{if(T[e.dataset.t])e.innerHTML=T[e.dataset.t]});document.title='هورغاديفرز | غوص PADI في الغردقة، البحر الأحمر';lang.textContent='English';lang.href='index.html'}
@@ -212,13 +214,22 @@ lvl.innerHTML=LV.map(l=>`<option value="${l[0]}">${L(l[0],l[1])}</option>`).join
 hotel.placeholder=L('e.g. Steigenberger','مثال: شتايجنبرجر');nm.placeholder=L('Your name','اسمك');
 const iso=d=>new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
 date.min=iso(new Date());date.value=iso(new Date(Date.now()+864e5));
-function build(){const d=DIVES.find(x=>x[0]===pick),lv=LV.find(x=>x[0]===lvl.value);
-  const dd=new Date(date.value+'T12:00').toLocaleDateString(AR?'ar-EG':'en-GB',{weekday:'long',day:'numeric',month:'long'});
-  const m=AR?`مرحبًا هورغاديفرز، أريد حجز: ${d[1]}\nالتاريخ: ${dd}\nعدد الأفراد: ${ppl.value}\nالمستوى: ${lv[1]}\nالفندق: ${hotel.value||'-'}\nالاسم: ${nm.value||'-'}`
-  :`Hello Hurghadivers, I'd like to book: ${d[0]}\nDate: ${dd}\nPeople: ${ppl.value}\nLevel: ${lv[0]}\nHotel: ${hotel.value||'-'}\nName: ${nm.value||'-'}`;
-  prev.textContent=m;send.href=`https://wa.me/${PH}?text=${encodeURIComponent(m)}`}
-dive.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pick=b.dataset.d;dive.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));if(pick==='First dive (no experience)')lvl.value='Never dived';build()});
-['date','ppl','lvl','hotel','nm'].forEach(i=>document.getElementById(i).addEventListener('input',build));build();
+const TM=CFG.slots;let tmv=TM[0];
+tm.innerHTML=TM.map((t,i)=>`<button type="button" data-t2="${t}" class="${i?'':'on'}">${S.t12(t)}</button>`).join('');
+tm.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tmv=b.dataset.t2;tm.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))});
+phn.placeholder=L('e.g. 010 1234 5678 or +49…','مثال: 010 1234 5678');
+function build(){}
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+  const bad=(el,m)=>{prev.hidden=false;prev.style.cssText='background:#fdecea;color:#8a1c12;border-color:#f3b8b0';prev.textContent=m;el&&el.focus()};
+  if(!date.value)return bad(date,L('Please choose a date.','من فضلك اختر التاريخ.'));
+  if(nm.value.trim().length<2)return bad(nm,L('Please write your name.','من فضلك اكتب اسمك.'));
+  if(phn.value.replace(/\D/g,'').length<8)return bad(phn,L('Please write your WhatsApp or phone number.','من فضلك اكتب رقم الواتساب أو الهاتف.'));
+  S.add({name:nm.value.trim(),phone:phn.value.trim(),choice:'',items:{[pick]:1},date:date.value,time:tmv,extra:{ppl:ppl.value,lvl:lvl.value,hotel:hotel.value.trim()},note:'',src:'Website'});
+  const d=DIVES.find(x=>x[0]===pick);prev.hidden=false;prev.style.cssText='background:#e7f7ee;color:#14532d;border-color:#a7dfbd';
+  prev.innerHTML=`<b>${L('Your dive is booked!','تم حجز غطستك!')}</b><br>${L(d[0],d[1])} · ${S.niceDay(date.value)} · ${S.t12(tmv)}<br>${L('The team will confirm your pickup on WhatsApp.','سيؤكد الفريق موعد الاستلام على واتساب.')}<br><small>${L('(Demo: open the <a href="admin.html" style="text-decoration:underline">dashboard</a> to see it arrive.)','(نسخة تجريبية: افتح <a href="admin-ar.html" style="text-decoration:underline">لوحة التحكم</a> لترى الحجز.)')}</small>`;
+  nm.value=phn.value=hotel.value=''});
+dive.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pick=b.dataset.d;dive.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));if(pick==='First dive (no experience)')lvl.value='Never dived'});
+
 document.querySelectorAll('.card').forEach(c=>{c.addEventListener('click',()=>{const b=dive.querySelector(`[data-d="${c.dataset.pick}"]`);b.click();document.getElementById('book').scrollIntoView()});
  c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*12}deg) rotateX(${-y*12}deg)`});c.addEventListener('pointerleave',()=>c.style.transform='')});
 waF.href=`https://wa.me/${PH}?text=${encodeURIComponent(L('Hello Hurghadivers, I have a question about diving.','مرحبًا هورغاديفرز، لدي سؤال عن الغوص.'))}`;
